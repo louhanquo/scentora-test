@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme inline {
+  --color-ink: #0c2218; --color-forest: #14532d; --color-leaf: #1f7a4d; --color-sage: #6fa98a;
+  --color-mint: #e8f4ec; --color-mist: #f5faf7; --color-line: #dcebe2;
+  --font-serif: var(--font-fraunces), Georgia, serif; --font-sans: var(--font-figtree), system-ui, sans-serif;
+}
+html { scroll-behavior: smooth }
+body { background: #fff; color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased }
+::selection { background: var(--color-mint) }
+.dots { background-image: radial-gradient(#cfe3d7 1px, transparent 1px); background-size: 22px 22px }
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 999px; padding: .8rem 1.5rem; font-weight: 600; font-size: .95rem; transition: box-shadow .25s, background .25s }
+.btn-primary { background: var(--color-forest); color: #fff; box-shadow: 0 8px 24px -8px rgba(20,83,45,.6) }
+.btn-primary:hover { background: var(--color-leaf) }
+.btn-ghost { background: #fff; color: var(--color-ink); border: 1px solid var(--color-line) }
+.btn-ghost:hover { background: var(--color-mint) }
+.btn-light { background: #fff; color: var(--color-forest) }
